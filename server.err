@@ -1,0 +1,25 @@
+127.0.0.1 - - [17/Oct/2026 04:17:29] "GET /quest-google-v2.yaml HTTP/1.1" 200 -
+127.0.0.1 - - [17/Oct/2026 04:17:36] "GET /quest-google-v2.yaml HTTP/1.1" 200 -
+127.0.0.1 - - [17/Oct/2026 14:58:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Oct/2026 15:00:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 23:48:43] code 404, message File not found
+127.0.0.1 - - [01/Dec/2026 23:48:43] "GET /v1/models HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 11:09:28] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:28] "GET /v1/models HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /system_stats HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /sdapi/v1/sd-models HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /v1/tts HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /tts HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /inference_sft HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /docs HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /health HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 11:09:40] code 404, message File not found
+127.0.0.1 - - [06/Dec/2026 11:09:40] "GET /api/tags HTTP/1.1" 404 -

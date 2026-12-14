@@ -1,0 +1,37 @@
+# 二进制 / 大文件（GitHub 单文件 100MB 限制，且二进制不适合入库）
+*.apk
+*.apk.idsig
+*.xapk
+*.zip
+mihomo
+mihomo-*.gz
+run/
+
+# 含订阅密钥的代理配置（UUID / password），绝不入库
+custom_clash.yaml
+local_test.yaml
+quest-google.yaml
+quest-google-v2.yaml
+quest-lan.yaml
+sub1_raw.txt
+sub2_raw.txt
+
+# 临时下载直链（含签名参数，会过期）
+gms_url.txt
+gsf_url.txt
+
+# 抓取/测试产物
+*.html
+*.json
+cache.db
+*.db
+
+# 截图与临时文件
+*.png
+.DS_Store
+quest_live_ai/build/
+quest_live_ai/*.idsig
+
+# 本地日志
+*.log
+nohup.out

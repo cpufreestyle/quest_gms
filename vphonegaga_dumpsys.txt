@@ -1,0 +1,1891 @@
+Activity Resolver Table:
+  Schemes:
+      tencent1109985539:
+        c81bd4f com.vphonegaga.titan/com.tencent.tauth.AuthActivity filter 505dcdc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "tencent1109985539"
+      5ea2bcc2978eea07c030355d:
+        af241e5 com.vphonegaga.titan/.StartActivity filter 9c6df6b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "5ea2bcc2978eea07c030355d"
+
+  Non-Data Actions:
+      com.vphonegaga.titan.MyNativeActivity1:
+        3f1b286 com.vphonegaga.titan/.MyNativeActivity1 filter bf20747
+          Action: "com.vphonegaga.titan.MyNativeActivity1"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity2:
+        c2eeb74 com.vphonegaga.titan/.MyNativeActivity2 filter b6fc89d
+          Action: "com.vphonegaga.titan.MyNativeActivity2"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity3:
+        4267112 com.vphonegaga.titan/.MyNativeActivity3 filter bdd0e3
+          Action: "com.vphonegaga.titan.MyNativeActivity3"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity4:
+        9094ae0 com.vphonegaga.titan/.MyNativeActivity4 filter 7055199
+          Action: "com.vphonegaga.titan.MyNativeActivity4"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity5:
+        1768c5e com.vphonegaga.titan/.MyNativeActivity5 filter cf2983f
+          Action: "com.vphonegaga.titan.MyNativeActivity5"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity6:
+        d68350c com.vphonegaga.titan/.MyNativeActivity6 filter 8d06e55
+          Action: "com.vphonegaga.titan.MyNativeActivity6"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity7:
+        d1b106a com.vphonegaga.titan/.MyNativeActivity7 filter f82795b
+          Action: "com.vphonegaga.titan.MyNativeActivity7"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity8:
+        2e995f8 com.vphonegaga.titan/.MyNativeActivity8 filter ef69ad1
+          Action: "com.vphonegaga.titan.MyNativeActivity8"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity9:
+        d1c936 com.vphonegaga.titan/.MyNativeActivity9 filter a655037
+          Action: "com.vphonegaga.titan.MyNativeActivity9"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity100:
+        2bc3120 com.vphonegaga.titan/.MyNativeActivity100 filter fd8dad9
+          Action: "com.vphonegaga.titan.MyNativeActivity100"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity101:
+        ed97c9e com.vphonegaga.titan/.MyNativeActivity101 filter 6c6637f
+          Action: "com.vphonegaga.titan.MyNativeActivity101"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity102:
+        8033f4c com.vphonegaga.titan/.MyNativeActivity102 filter 7734b95
+          Action: "com.vphonegaga.titan.MyNativeActivity102"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity103:
+        75cc4aa com.vphonegaga.titan/.MyNativeActivity103 filter be7b89b
+          Action: "com.vphonegaga.titan.MyNativeActivity103"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity104:
+        ecb0438 com.vphonegaga.titan/.MyNativeActivity104 filter 30a0c11
+          Action: "com.vphonegaga.titan.MyNativeActivity104"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity105:
+        11a8176 com.vphonegaga.titan/.MyNativeActivity105 filter 2ff4377
+          Action: "com.vphonegaga.titan.MyNativeActivity105"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity106:
+        2482be4 com.vphonegaga.titan/.MyNativeActivity106 filter c72584d
+          Action: "com.vphonegaga.titan.MyNativeActivity106"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity107:
+        c253f02 com.vphonegaga.titan/.MyNativeActivity107 filter 29aa013
+          Action: "com.vphonegaga.titan.MyNativeActivity107"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity108:
+        a4e2250 com.vphonegaga.titan/.MyNativeActivity108 filter b992c49
+          Action: "com.vphonegaga.titan.MyNativeActivity108"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity109:
+        52c494e com.vphonegaga.titan/.MyNativeActivity109 filter 2852a6f
+          Action: "com.vphonegaga.titan.MyNativeActivity109"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity110:
+        67b137c com.vphonegaga.titan/.MyNativeActivity110 filter 3f4405
+          Action: "com.vphonegaga.titan.MyNativeActivity110"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity111:
+        287ac5a com.vphonegaga.titan/.MyNativeActivity111 filter 1e3fe8b
+          Action: "com.vphonegaga.titan.MyNativeActivity111"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity112:
+        23eb68 com.vphonegaga.titan/.MyNativeActivity112 filter b751b81
+          Action: "com.vphonegaga.titan.MyNativeActivity112"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity113:
+        6043426 com.vphonegaga.titan/.MyNativeActivity113 filter 311f867
+          Action: "com.vphonegaga.titan.MyNativeActivity113"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity114:
+        f005614 com.vphonegaga.titan/.MyNativeActivity114 filter 4d6eebd
+          Action: "com.vphonegaga.titan.MyNativeActivity114"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity115:
+        f6f6cb2 com.vphonegaga.titan/.MyNativeActivity115 filter 93bb403
+          Action: "com.vphonegaga.titan.MyNativeActivity115"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity116:
+        c96bf80 com.vphonegaga.titan/.MyNativeActivity116 filter 788b9b9
+          Action: "com.vphonegaga.titan.MyNativeActivity116"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity117:
+        be3a1fe com.vphonegaga.titan/.MyNativeActivity117 filter 3bb8d5f
+          Action: "com.vphonegaga.titan.MyNativeActivity117"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity118:
+        26853ac com.vphonegaga.titan/.MyNativeActivity118 filter 2f23875
+          Action: "com.vphonegaga.titan.MyNativeActivity118"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity119:
+        dd3e00a com.vphonegaga.titan/.MyNativeActivity119 filter 335a07b
+          Action: "com.vphonegaga.titan.MyNativeActivity119"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity120:
+        edcfe98 com.vphonegaga.titan/.MyNativeActivity120 filter b3ae6f1
+          Action: "com.vphonegaga.titan.MyNativeActivity120"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity121:
+        9d7f2d6 com.vphonegaga.titan/.MyNativeActivity121 filter 473c957
+          Action: "com.vphonegaga.titan.MyNativeActivity121"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity122:
+        cef6c44 com.vphonegaga.titan/.MyNativeActivity122 filter 586012d
+          Action: "com.vphonegaga.titan.MyNativeActivity122"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity123:
+        4386662 com.vphonegaga.titan/.MyNativeActivity123 filter d01a3f3
+          Action: "com.vphonegaga.titan.MyNativeActivity123"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity124:
+        a9908b0 com.vphonegaga.titan/.MyNativeActivity124 filter bee8329
+          Action: "com.vphonegaga.titan.MyNativeActivity124"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity125:
+        b3a86ae com.vphonegaga.titan/.MyNativeActivity125 filter 5888c4f
+          Action: "com.vphonegaga.titan.MyNativeActivity125"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity126:
+        9fdffdc com.vphonegaga.titan/.MyNativeActivity126 filter 54328e5
+          Action: "com.vphonegaga.titan.MyNativeActivity126"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity127:
+        a2c5fba com.vphonegaga.titan/.MyNativeActivity127 filter deb9e6b
+          Action: "com.vphonegaga.titan.MyNativeActivity127"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity128:
+        9593dc8 com.vphonegaga.titan/.MyNativeActivity128 filter c826e61
+          Action: "com.vphonegaga.titan.MyNativeActivity128"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity129:
+        130bd86 com.vphonegaga.titan/.MyNativeActivity129 filter 723b647
+          Action: "com.vphonegaga.titan.MyNativeActivity129"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity130:
+        da86e74 com.vphonegaga.titan/.MyNativeActivity130 filter 4168f9d
+          Action: "com.vphonegaga.titan.MyNativeActivity130"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity131:
+        dcb2c12 com.vphonegaga.titan/.MyNativeActivity131 filter edb6fe3
+          Action: "com.vphonegaga.titan.MyNativeActivity131"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity132:
+        c17fde0 com.vphonegaga.titan/.MyNativeActivity132 filter d18899
+          Action: "com.vphonegaga.titan.MyNativeActivity132"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity133:
+        2bf75e com.vphonegaga.titan/.MyNativeActivity133 filter 8cb273f
+          Action: "com.vphonegaga.titan.MyNativeActivity133"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity134:
+        e2f180c com.vphonegaga.titan/.MyNativeActivity134 filter 8a91555
+          Action: "com.vphonegaga.titan.MyNativeActivity134"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity135:
+        93c2b6a com.vphonegaga.titan/.MyNativeActivity135 filter 1d4f85b
+          Action: "com.vphonegaga.titan.MyNativeActivity135"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity136:
+        cbba8f8 com.vphonegaga.titan/.MyNativeActivity136 filter 132b1d1
+          Action: "com.vphonegaga.titan.MyNativeActivity136"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity137:
+        d699436 com.vphonegaga.titan/.MyNativeActivity137 filter 8e0bf37
+          Action: "com.vphonegaga.titan.MyNativeActivity137"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity138:
+        d7e5ca4 com.vphonegaga.titan/.MyNativeActivity138 filter 9df9a0d
+          Action: "com.vphonegaga.titan.MyNativeActivity138"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity139:
+        832bdc2 com.vphonegaga.titan/.MyNativeActivity139 filter 97817d3
+          Action: "com.vphonegaga.titan.MyNativeActivity139"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity140:
+        f969f10 com.vphonegaga.titan/.MyNativeActivity140 filter df8ca09
+          Action: "com.vphonegaga.titan.MyNativeActivity140"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity141:
+        c72f40e com.vphonegaga.titan/.MyNativeActivity141 filter 4225e2f
+          Action: "com.vphonegaga.titan.MyNativeActivity141"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity142:
+        2ae9c3c com.vphonegaga.titan/.MyNativeActivity142 filter a5afdc5
+          Action: "com.vphonegaga.titan.MyNativeActivity142"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity143:
+        d6e431a com.vphonegaga.titan/.MyNativeActivity143 filter 80ae4b
+          Action: "com.vphonegaga.titan.MyNativeActivity143"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity144:
+        4e74028 com.vphonegaga.titan/.MyNativeActivity144 filter 2f2b141
+          Action: "com.vphonegaga.titan.MyNativeActivity144"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity145:
+        c9d76e6 com.vphonegaga.titan/.MyNativeActivity145 filter 529e427
+          Action: "com.vphonegaga.titan.MyNativeActivity145"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity146:
+        38436d4 com.vphonegaga.titan/.MyNativeActivity146 filter 3f8207d
+          Action: "com.vphonegaga.titan.MyNativeActivity146"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity147:
+        83a1b72 com.vphonegaga.titan/.MyNativeActivity147 filter 1469bc3
+          Action: "com.vphonegaga.titan.MyNativeActivity147"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity148:
+        a57ec40 com.vphonegaga.titan/.MyNativeActivity148 filter aeb4779
+          Action: "com.vphonegaga.titan.MyNativeActivity148"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity149:
+        68a7cbe com.vphonegaga.titan/.MyNativeActivity149 filter 3ed311f
+          Action: "com.vphonegaga.titan.MyNativeActivity149"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity150:
+        def8c6c com.vphonegaga.titan/.MyNativeActivity150 filter 34fe235
+          Action: "com.vphonegaga.titan.MyNativeActivity150"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity151:
+        9eda6ca com.vphonegaga.titan/.MyNativeActivity151 filter d3dc03b
+          Action: "com.vphonegaga.titan.MyNativeActivity151"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity152:
+        c7f0358 com.vphonegaga.titan/.MyNativeActivity152 filter 3296cb1
+          Action: "com.vphonegaga.titan.MyNativeActivity152"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity153:
+        9a76596 com.vphonegaga.titan/.MyNativeActivity153 filter 53e2517
+          Action: "com.vphonegaga.titan.MyNativeActivity153"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity154:
+        18cfd04 com.vphonegaga.titan/.MyNativeActivity154 filter 33722ed
+          Action: "com.vphonegaga.titan.MyNativeActivity154"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity155:
+        b6c4522 com.vphonegaga.titan/.MyNativeActivity155 filter 475fbb3
+          Action: "com.vphonegaga.titan.MyNativeActivity155"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity156:
+        85ee570 com.vphonegaga.titan/.MyNativeActivity156 filter ef000e9
+          Action: "com.vphonegaga.titan.MyNativeActivity156"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity157:
+        9ad916e com.vphonegaga.titan/.MyNativeActivity157 filter a4aa00f
+          Action: "com.vphonegaga.titan.MyNativeActivity157"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity158:
+        924e89c com.vphonegaga.titan/.MyNativeActivity158 filter 83ec2a5
+          Action: "com.vphonegaga.titan.MyNativeActivity158"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity159:
+        2a5567a com.vphonegaga.titan/.MyNativeActivity159 filter d1b2e2b
+          Action: "com.vphonegaga.titan.MyNativeActivity159"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity160:
+        ce5f288 com.vphonegaga.titan/.MyNativeActivity160 filter afde421
+          Action: "com.vphonegaga.titan.MyNativeActivity160"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity161:
+        c226046 com.vphonegaga.titan/.MyNativeActivity161 filter 1c8207
+          Action: "com.vphonegaga.titan.MyNativeActivity161"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity162:
+        42baf34 com.vphonegaga.titan/.MyNativeActivity162 filter c33a15d
+          Action: "com.vphonegaga.titan.MyNativeActivity162"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity163:
+        8143ad2 com.vphonegaga.titan/.MyNativeActivity163 filter af537a3
+          Action: "com.vphonegaga.titan.MyNativeActivity163"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity164:
+        c6e8aa0 com.vphonegaga.titan/.MyNativeActivity164 filter 10df659
+          Action: "com.vphonegaga.titan.MyNativeActivity164"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity165:
+        5d7321e com.vphonegaga.titan/.MyNativeActivity165 filter f19aaff
+          Action: "com.vphonegaga.titan.MyNativeActivity165"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity166:
+        41b0cc com.vphonegaga.titan/.MyNativeActivity166 filter 99e9f15
+          Action: "com.vphonegaga.titan.MyNativeActivity166"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity167:
+        c40522a com.vphonegaga.titan/.MyNativeActivity167 filter 6e7f81b
+          Action: "com.vphonegaga.titan.MyNativeActivity167"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity168:
+        e3f0db8 com.vphonegaga.titan/.MyNativeActivity168 filter b571791
+          Action: "com.vphonegaga.titan.MyNativeActivity168"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity169:
+        86966f6 com.vphonegaga.titan/.MyNativeActivity169 filter a83faf7
+          Action: "com.vphonegaga.titan.MyNativeActivity169"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity170:
+        2b34d64 com.vphonegaga.titan/.MyNativeActivity170 filter 7449bcd
+          Action: "com.vphonegaga.titan.MyNativeActivity170"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity171:
+        d3cfc82 com.vphonegaga.titan/.MyNativeActivity171 filter 6734f93
+          Action: "com.vphonegaga.titan.MyNativeActivity171"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity172:
+        9dbd0 com.vphonegaga.titan/.MyNativeActivity172 filter 80c27c9
+          Action: "com.vphonegaga.titan.MyNativeActivity172"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity173:
+        fc25ece com.vphonegaga.titan/.MyNativeActivity173 filter ff951ef
+          Action: "com.vphonegaga.titan.MyNativeActivity173"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity174:
+        1f8e4fc com.vphonegaga.titan/.MyNativeActivity174 filter 3a67785
+          Action: "com.vphonegaga.titan.MyNativeActivity174"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity175:
+        c2999da com.vphonegaga.titan/.MyNativeActivity175 filter 3331e0b
+          Action: "com.vphonegaga.titan.MyNativeActivity175"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity176:
+        76d54e8 com.vphonegaga.titan/.MyNativeActivity176 filter cdc0701
+          Action: "com.vphonegaga.titan.MyNativeActivity176"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity177:
+        f9779a6 com.vphonegaga.titan/.MyNativeActivity177 filter 6f38fe7
+          Action: "com.vphonegaga.titan.MyNativeActivity177"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity178:
+        f36d794 com.vphonegaga.titan/.MyNativeActivity178 filter 81123d
+          Action: "com.vphonegaga.titan.MyNativeActivity178"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity179:
+        2b18a32 com.vphonegaga.titan/.MyNativeActivity179 filter 25f4383
+          Action: "com.vphonegaga.titan.MyNativeActivity179"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity180:
+        373d900 com.vphonegaga.titan/.MyNativeActivity180 filter a719539
+          Action: "com.vphonegaga.titan.MyNativeActivity180"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity181:
+        ea177e com.vphonegaga.titan/.MyNativeActivity181 filter 4894df
+          Action: "com.vphonegaga.titan.MyNativeActivity181"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity182:
+        fbd852c com.vphonegaga.titan/.MyNativeActivity182 filter e4d4bf5
+          Action: "com.vphonegaga.titan.MyNativeActivity182"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity183:
+        88c2d8a com.vphonegaga.titan/.MyNativeActivity183 filter c4b9ffb
+          Action: "com.vphonegaga.titan.MyNativeActivity183"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity184:
+        e13c818 com.vphonegaga.titan/.MyNativeActivity184 filter ff3b271
+          Action: "com.vphonegaga.titan.MyNativeActivity184"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity185:
+        f879856 com.vphonegaga.titan/.MyNativeActivity185 filter 5aa40d7
+          Action: "com.vphonegaga.titan.MyNativeActivity185"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity186:
+        6894dc4 com.vphonegaga.titan/.MyNativeActivity186 filter 7c004ad
+          Action: "com.vphonegaga.titan.MyNativeActivity186"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity187:
+        8fce3e2 com.vphonegaga.titan/.MyNativeActivity187 filter 3e81373
+          Action: "com.vphonegaga.titan.MyNativeActivity187"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity188:
+        daf8230 com.vphonegaga.titan/.MyNativeActivity188 filter e853ea9
+          Action: "com.vphonegaga.titan.MyNativeActivity188"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity189:
+        7895c2e com.vphonegaga.titan/.MyNativeActivity189 filter 92673cf
+          Action: "com.vphonegaga.titan.MyNativeActivity189"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity190:
+        dc2915c com.vphonegaga.titan/.MyNativeActivity190 filter d4a1c65
+          Action: "com.vphonegaga.titan.MyNativeActivity190"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity191:
+        8530d3a com.vphonegaga.titan/.MyNativeActivity191 filter e407deb
+          Action: "com.vphonegaga.titan.MyNativeActivity191"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity192:
+        6956748 com.vphonegaga.titan/.MyNativeActivity192 filter cc519e1
+          Action: "com.vphonegaga.titan.MyNativeActivity192"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity193:
+        2d4c306 com.vphonegaga.titan/.MyNativeActivity193 filter 4a70dc7
+          Action: "com.vphonegaga.titan.MyNativeActivity193"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity194:
+        3daff4 com.vphonegaga.titan/.MyNativeActivity194 filter 98731d
+          Action: "com.vphonegaga.titan.MyNativeActivity194"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity195:
+        96a0992 com.vphonegaga.titan/.MyNativeActivity195 filter 9fcbf63
+          Action: "com.vphonegaga.titan.MyNativeActivity195"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity196:
+        c7fd760 com.vphonegaga.titan/.MyNativeActivity196 filter a4e2419
+          Action: "com.vphonegaga.titan.MyNativeActivity196"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity197:
+        69b2cde com.vphonegaga.titan/.MyNativeActivity197 filter 971eebf
+          Action: "com.vphonegaga.titan.MyNativeActivity197"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity198:
+        2fb098c com.vphonegaga.titan/.MyNativeActivity198 filter 13e8d5
+          Action: "com.vphonegaga.titan.MyNativeActivity198"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity199:
+        32938ea com.vphonegaga.titan/.MyNativeActivity199 filter 6e0b7db
+          Action: "com.vphonegaga.titan.MyNativeActivity199"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity200:
+        4153278 com.vphonegaga.titan/.MyNativeActivity200 filter 3373d51
+          Action: "com.vphonegaga.titan.MyNativeActivity200"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity201:
+        d9f9b6 com.vphonegaga.titan/.MyNativeActivity201 filter fa8f6b7
+          Action: "com.vphonegaga.titan.MyNativeActivity201"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity202:
+        ea6fe24 com.vphonegaga.titan/.MyNativeActivity202 filter 2615d8d
+          Action: "com.vphonegaga.titan.MyNativeActivity202"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity203:
+        603fb42 com.vphonegaga.titan/.MyNativeActivity203 filter d4c4753
+          Action: "com.vphonegaga.titan.MyNativeActivity203"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity204:
+        467d890 com.vphonegaga.titan/.MyNativeActivity204 filter 3934589
+          Action: "com.vphonegaga.titan.MyNativeActivity204"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity205:
+        5da898e com.vphonegaga.titan/.MyNativeActivity205 filter 5ca05af
+          Action: "com.vphonegaga.titan.MyNativeActivity205"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity206:
+        919edbc com.vphonegaga.titan/.MyNativeActivity206 filter 1e1b145
+          Action: "com.vphonegaga.titan.MyNativeActivity206"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity207:
+        179b09a com.vphonegaga.titan/.MyNativeActivity207 filter 5bb4dcb
+          Action: "com.vphonegaga.titan.MyNativeActivity207"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity208:
+        87629a8 com.vphonegaga.titan/.MyNativeActivity208 filter af11cc1
+          Action: "com.vphonegaga.titan.MyNativeActivity208"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity209:
+        db23c66 com.vphonegaga.titan/.MyNativeActivity209 filter 2efba7
+          Action: "com.vphonegaga.titan.MyNativeActivity209"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity210:
+        ed83854 com.vphonegaga.titan/.MyNativeActivity210 filter 831c3fd
+          Action: "com.vphonegaga.titan.MyNativeActivity210"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity211:
+        995b8f2 com.vphonegaga.titan/.MyNativeActivity211 filter 45ab43
+          Action: "com.vphonegaga.titan.MyNativeActivity211"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity212:
+        aa85c0 com.vphonegaga.titan/.MyNativeActivity212 filter fdba2f9
+          Action: "com.vphonegaga.titan.MyNativeActivity212"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity213:
+        1c2723e com.vphonegaga.titan/.MyNativeActivity213 filter 88db89f
+          Action: "com.vphonegaga.titan.MyNativeActivity213"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity214:
+        c923dec com.vphonegaga.titan/.MyNativeActivity214 filter 9aa75b5
+          Action: "com.vphonegaga.titan.MyNativeActivity214"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity215:
+        c6f744a com.vphonegaga.titan/.MyNativeActivity215 filter c1f3fbb
+          Action: "com.vphonegaga.titan.MyNativeActivity215"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity216:
+        45b4cd8 com.vphonegaga.titan/.MyNativeActivity216 filter 359b831
+          Action: "com.vphonegaga.titan.MyNativeActivity216"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity217:
+        a388b16 com.vphonegaga.titan/.MyNativeActivity217 filter d781c97
+          Action: "com.vphonegaga.titan.MyNativeActivity217"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity218:
+        8a45e84 com.vphonegaga.titan/.MyNativeActivity218 filter e0a66d
+          Action: "com.vphonegaga.titan.MyNativeActivity218"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity219:
+        7aa42a2 com.vphonegaga.titan/.MyNativeActivity219 filter f17eb33
+          Action: "com.vphonegaga.titan.MyNativeActivity219"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity220:
+        34adef0 com.vphonegaga.titan/.MyNativeActivity220 filter 46e3c69
+          Action: "com.vphonegaga.titan.MyNativeActivity220"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity221:
+        b8de6ee com.vphonegaga.titan/.MyNativeActivity221 filter 1dc078f
+          Action: "com.vphonegaga.titan.MyNativeActivity221"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity222:
+        c96fa1c com.vphonegaga.titan/.MyNativeActivity222 filter a253625
+          Action: "com.vphonegaga.titan.MyNativeActivity222"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity223:
+        df583fa com.vphonegaga.titan/.MyNativeActivity223 filter d1b8dab
+          Action: "com.vphonegaga.titan.MyNativeActivity223"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity224:
+        7279c08 com.vphonegaga.titan/.MyNativeActivity224 filter 3980fa1
+          Action: "com.vphonegaga.titan.MyNativeActivity224"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity225:
+        407e5c6 com.vphonegaga.titan/.MyNativeActivity225 filter c835987
+          Action: "com.vphonegaga.titan.MyNativeActivity225"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity226:
+        e9e70b4 com.vphonegaga.titan/.MyNativeActivity226 filter f0504dd
+          Action: "com.vphonegaga.titan.MyNativeActivity226"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity227:
+        c8c9852 com.vphonegaga.titan/.MyNativeActivity227 filter fb20723
+          Action: "com.vphonegaga.titan.MyNativeActivity227"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity228:
+        50be420 com.vphonegaga.titan/.MyNativeActivity228 filter 65211d9
+          Action: "com.vphonegaga.titan.MyNativeActivity228"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity229:
+        937e79e com.vphonegaga.titan/.MyNativeActivity229 filter 793f27f
+          Action: "com.vphonegaga.titan.MyNativeActivity229"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity230:
+        b1b224c com.vphonegaga.titan/.MyNativeActivity230 filter 1c8f295
+          Action: "com.vphonegaga.titan.MyNativeActivity230"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity231:
+        b6dfaa com.vphonegaga.titan/.MyNativeActivity231 filter d7f379b
+          Action: "com.vphonegaga.titan.MyNativeActivity231"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity232:
+        efe1738 com.vphonegaga.titan/.MyNativeActivity232 filter a932311
+          Action: "com.vphonegaga.titan.MyNativeActivity232"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity233:
+        57b4c76 com.vphonegaga.titan/.MyNativeActivity233 filter fb277
+          Action: "com.vphonegaga.titan.MyNativeActivity233"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity234:
+        e196ee4 com.vphonegaga.titan/.MyNativeActivity234 filter 8f5df4d
+          Action: "com.vphonegaga.titan.MyNativeActivity234"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity235:
+        d47ba02 com.vphonegaga.titan/.MyNativeActivity235 filter 1c2ff13
+          Action: "com.vphonegaga.titan.MyNativeActivity235"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity236:
+        5709550 com.vphonegaga.titan/.MyNativeActivity236 filter a4e2349
+          Action: "com.vphonegaga.titan.MyNativeActivity236"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity237:
+        57b744e com.vphonegaga.titan/.MyNativeActivity237 filter 554796f
+          Action: "com.vphonegaga.titan.MyNativeActivity237"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity238:
+        cd1b67c com.vphonegaga.titan/.MyNativeActivity238 filter accab05
+          Action: "com.vphonegaga.titan.MyNativeActivity238"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity239:
+        1e875a com.vphonegaga.titan/.MyNativeActivity239 filter 3d93d8b
+          Action: "com.vphonegaga.titan.MyNativeActivity239"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity240:
+        8c1be68 com.vphonegaga.titan/.MyNativeActivity240 filter ef1f281
+          Action: "com.vphonegaga.titan.MyNativeActivity240"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity241:
+        5adbf26 com.vphonegaga.titan/.MyNativeActivity241 filter 89c2767
+          Action: "com.vphonegaga.titan.MyNativeActivity241"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity242:
+        f285914 com.vphonegaga.titan/.MyNativeActivity242 filter 8ca35bd
+          Action: "com.vphonegaga.titan.MyNativeActivity242"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity243:
+        7a6a7b2 com.vphonegaga.titan/.MyNativeActivity243 filter eb9d303
+          Action: "com.vphonegaga.titan.MyNativeActivity243"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity244:
+        abbf280 com.vphonegaga.titan/.MyNativeActivity244 filter 4e970b9
+          Action: "com.vphonegaga.titan.MyNativeActivity244"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity245:
+        fd38cfe com.vphonegaga.titan/.MyNativeActivity245 filter c7c9c5f
+          Action: "com.vphonegaga.titan.MyNativeActivity245"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity246:
+        92db6ac com.vphonegaga.titan/.MyNativeActivity246 filter b275f75
+          Action: "com.vphonegaga.titan.MyNativeActivity246"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity247:
+        8577b0a com.vphonegaga.titan/.MyNativeActivity247 filter 8789f7b
+          Action: "com.vphonegaga.titan.MyNativeActivity247"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity248:
+        159198 com.vphonegaga.titan/.MyNativeActivity248 filter f1b7df1
+          Action: "com.vphonegaga.titan.MyNativeActivity248"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity249:
+        87a3dd6 com.vphonegaga.titan/.MyNativeActivity249 filter 467b857
+          Action: "com.vphonegaga.titan.MyNativeActivity249"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity250:
+        49e2f44 com.vphonegaga.titan/.MyNativeActivity250 filter c59082d
+          Action: "com.vphonegaga.titan.MyNativeActivity250"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity251:
+        2346162 com.vphonegaga.titan/.MyNativeActivity251 filter 9c582f3
+          Action: "com.vphonegaga.titan.MyNativeActivity251"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity252:
+        1f0fbb0 com.vphonegaga.titan/.MyNativeActivity252 filter a6afa29
+          Action: "com.vphonegaga.titan.MyNativeActivity252"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity253:
+        c7b31ae com.vphonegaga.titan/.MyNativeActivity253 filter 42b5b4f
+          Action: "com.vphonegaga.titan.MyNativeActivity253"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity254:
+        a6222dc com.vphonegaga.titan/.MyNativeActivity254 filter 4900fe5
+          Action: "com.vphonegaga.titan.MyNativeActivity254"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity255:
+        64cbaba com.vphonegaga.titan/.MyNativeActivity255 filter 56c5d6b
+          Action: "com.vphonegaga.titan.MyNativeActivity255"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity256:
+        f5c90c8 com.vphonegaga.titan/.MyNativeActivity256 filter 136c561
+          Action: "com.vphonegaga.titan.MyNativeActivity256"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      android.intent.action.MAIN:
+        af241e5 com.vphonegaga.titan/.StartActivity filter 55804ba
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+      android.intent.action.WebViewActivity:
+        981eac8 com.vphonegaga.titan/.WebViewActivity filter 8a1761
+          Action: "android.intent.action.WebViewActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.vphonegaga.titan.MyNativeActivity10:
+        d1e19a4 com.vphonegaga.titan/.MyNativeActivity10 filter a79130d
+          Action: "com.vphonegaga.titan.MyNativeActivity10"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity11:
+        26942c2 com.vphonegaga.titan/.MyNativeActivity11 filter d34b8d3
+          Action: "com.vphonegaga.titan.MyNativeActivity11"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity12:
+        5f52c10 com.vphonegaga.titan/.MyNativeActivity12 filter 130d309
+          Action: "com.vphonegaga.titan.MyNativeActivity12"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity13:
+        40cc90e com.vphonegaga.titan/.MyNativeActivity13 filter d880f2f
+          Action: "com.vphonegaga.titan.MyNativeActivity13"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity14:
+        4e8f93c com.vphonegaga.titan/.MyNativeActivity14 filter 38a96c5
+          Action: "com.vphonegaga.titan.MyNativeActivity14"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity15:
+        d50681a com.vphonegaga.titan/.MyNativeActivity15 filter 9106f4b
+          Action: "com.vphonegaga.titan.MyNativeActivity15"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity16:
+        cea6d28 com.vphonegaga.titan/.MyNativeActivity16 filter 202da41
+          Action: "com.vphonegaga.titan.MyNativeActivity16"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity17:
+        8fcebe6 com.vphonegaga.titan/.MyNativeActivity17 filter d74b527
+          Action: "com.vphonegaga.titan.MyNativeActivity17"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity18:
+        d0d33d4 com.vphonegaga.titan/.MyNativeActivity18 filter e61d97d
+          Action: "com.vphonegaga.titan.MyNativeActivity18"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity19:
+        39be072 com.vphonegaga.titan/.MyNativeActivity19 filter 1ed7cc3
+          Action: "com.vphonegaga.titan.MyNativeActivity19"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity20:
+        ff3b940 com.vphonegaga.titan/.MyNativeActivity20 filter 4b79079
+          Action: "com.vphonegaga.titan.MyNativeActivity20"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity21:
+        6c391be com.vphonegaga.titan/.MyNativeActivity21 filter ea1221f
+          Action: "com.vphonegaga.titan.MyNativeActivity21"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity22:
+        5fb296c com.vphonegaga.titan/.MyNativeActivity22 filter 817bb35
+          Action: "com.vphonegaga.titan.MyNativeActivity22"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity23:
+        d230bca com.vphonegaga.titan/.MyNativeActivity23 filter dbfc13b
+          Action: "com.vphonegaga.titan.MyNativeActivity23"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity24:
+        6277058 com.vphonegaga.titan/.MyNativeActivity24 filter f15d5b1
+          Action: "com.vphonegaga.titan.MyNativeActivity24"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity25:
+        b4e1a96 com.vphonegaga.titan/.MyNativeActivity25 filter 25f3617
+          Action: "com.vphonegaga.titan.MyNativeActivity25"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity26:
+        1cf3a04 com.vphonegaga.titan/.MyNativeActivity26 filter c011bed
+          Action: "com.vphonegaga.titan.MyNativeActivity26"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity27:
+        9494a22 com.vphonegaga.titan/.MyNativeActivity27 filter 1171cb3
+          Action: "com.vphonegaga.titan.MyNativeActivity27"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity28:
+        707f270 com.vphonegaga.titan/.MyNativeActivity28 filter ce089e9
+          Action: "com.vphonegaga.titan.MyNativeActivity28"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity29:
+        8d5e66e com.vphonegaga.titan/.MyNativeActivity29 filter 65cd10f
+          Action: "com.vphonegaga.titan.MyNativeActivity29"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity30:
+        dd1c59c com.vphonegaga.titan/.MyNativeActivity30 filter f2edba5
+          Action: "com.vphonegaga.titan.MyNativeActivity30"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity31:
+        47dfb7a com.vphonegaga.titan/.MyNativeActivity31 filter 69f6f2b
+          Action: "com.vphonegaga.titan.MyNativeActivity31"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity32:
+        c039f88 com.vphonegaga.titan/.MyNativeActivity32 filter 3568d21
+          Action: "com.vphonegaga.titan.MyNativeActivity32"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity33:
+        3605546 com.vphonegaga.titan/.MyNativeActivity33 filter 423d307
+          Action: "com.vphonegaga.titan.MyNativeActivity33"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity34:
+        bf72c34 com.vphonegaga.titan/.MyNativeActivity34 filter bedda5d
+          Action: "com.vphonegaga.titan.MyNativeActivity34"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity35:
+        dbc7fd2 com.vphonegaga.titan/.MyNativeActivity35 filter 6a098a3
+          Action: "com.vphonegaga.titan.MyNativeActivity35"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity36:
+        1f4d7a0 com.vphonegaga.titan/.MyNativeActivity36 filter 4b2bf59
+          Action: "com.vphonegaga.titan.MyNativeActivity36"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity37:
+        e3ec71e com.vphonegaga.titan/.MyNativeActivity37 filter 9a1bff
+          Action: "com.vphonegaga.titan.MyNativeActivity37"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity38:
+        c5fcdcc com.vphonegaga.titan/.MyNativeActivity38 filter d46f815
+          Action: "com.vphonegaga.titan.MyNativeActivity38"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity39:
+        c0c372a com.vphonegaga.titan/.MyNativeActivity39 filter e7e791b
+          Action: "com.vphonegaga.titan.MyNativeActivity39"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity40:
+        aa1fab8 com.vphonegaga.titan/.MyNativeActivity40 filter 3ac0091
+          Action: "com.vphonegaga.titan.MyNativeActivity40"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity41:
+        98e9bf6 com.vphonegaga.titan/.MyNativeActivity41 filter b818bf7
+          Action: "com.vphonegaga.titan.MyNativeActivity41"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity42:
+        6d80a64 com.vphonegaga.titan/.MyNativeActivity42 filter a7f14cd
+          Action: "com.vphonegaga.titan.MyNativeActivity42"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity43:
+        4008182 com.vphonegaga.titan/.MyNativeActivity43 filter 838f093
+          Action: "com.vphonegaga.titan.MyNativeActivity43"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity44:
+        e3d68d0 com.vphonegaga.titan/.MyNativeActivity44 filter 6f530c9
+          Action: "com.vphonegaga.titan.MyNativeActivity44"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity45:
+        fb933ce com.vphonegaga.titan/.MyNativeActivity45 filter ef802ef
+          Action: "com.vphonegaga.titan.MyNativeActivity45"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity46:
+        45841fc com.vphonegaga.titan/.MyNativeActivity46 filter 2971085
+          Action: "com.vphonegaga.titan.MyNativeActivity46"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity47:
+        d38beda com.vphonegaga.titan/.MyNativeActivity47 filter 1ebdf0b
+          Action: "com.vphonegaga.titan.MyNativeActivity47"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity48:
+        ce581e8 com.vphonegaga.titan/.MyNativeActivity48 filter cbd3001
+          Action: "com.vphonegaga.titan.MyNativeActivity48"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity49:
+        2f3eea6 com.vphonegaga.titan/.MyNativeActivity49 filter ef760e7
+          Action: "com.vphonegaga.titan.MyNativeActivity49"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity50:
+        884d494 com.vphonegaga.titan/.MyNativeActivity50 filter 7cbcb3d
+          Action: "com.vphonegaga.titan.MyNativeActivity50"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity51:
+        7e04f32 com.vphonegaga.titan/.MyNativeActivity51 filter 54f2483
+          Action: "com.vphonegaga.titan.MyNativeActivity51"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity52:
+        24a600 com.vphonegaga.titan/.MyNativeActivity52 filter e2ede39
+          Action: "com.vphonegaga.titan.MyNativeActivity52"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity53:
+        ac02c7e com.vphonegaga.titan/.MyNativeActivity53 filter 8d585df
+          Action: "com.vphonegaga.titan.MyNativeActivity53"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity54:
+        b2e222c com.vphonegaga.titan/.MyNativeActivity54 filter b1624f5
+          Action: "com.vphonegaga.titan.MyNativeActivity54"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity55:
+        22e928a com.vphonegaga.titan/.MyNativeActivity55 filter f36a0fb
+          Action: "com.vphonegaga.titan.MyNativeActivity55"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity56:
+        c713518 com.vphonegaga.titan/.MyNativeActivity56 filter 2f11b71
+          Action: "com.vphonegaga.titan.MyNativeActivity56"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity57:
+        16b4d56 com.vphonegaga.titan/.MyNativeActivity57 filter 2c451d7
+          Action: "com.vphonegaga.titan.MyNativeActivity57"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity58:
+        1d08ac4 com.vphonegaga.titan/.MyNativeActivity58 filter 7aafdad
+          Action: "com.vphonegaga.titan.MyNativeActivity58"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity59:
+        de6e8e2 com.vphonegaga.titan/.MyNativeActivity59 filter 7123473
+          Action: "com.vphonegaga.titan.MyNativeActivity59"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity60:
+        2ad8f30 com.vphonegaga.titan/.MyNativeActivity60 filter 4a6c7a9
+          Action: "com.vphonegaga.titan.MyNativeActivity60"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity61:
+        18eb12e com.vphonegaga.titan/.MyNativeActivity61 filter b51a4cf
+          Action: "com.vphonegaga.titan.MyNativeActivity61"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity62:
+        9146e5c com.vphonegaga.titan/.MyNativeActivity62 filter e7b3565
+          Action: "com.vphonegaga.titan.MyNativeActivity62"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity63:
+        5d8b23a com.vphonegaga.titan/.MyNativeActivity63 filter 66dbeeb
+          Action: "com.vphonegaga.titan.MyNativeActivity63"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity64:
+        1a81448 com.vphonegaga.titan/.MyNativeActivity64 filter 26ec2e1
+          Action: "com.vphonegaga.titan.MyNativeActivity64"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity65:
+        38fb806 com.vphonegaga.titan/.MyNativeActivity65 filter 8e75ec7
+          Action: "com.vphonegaga.titan.MyNativeActivity65"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity66:
+        e4e2cf4 com.vphonegaga.titan/.MyNativeActivity66 filter 1b3ac1d
+          Action: "com.vphonegaga.titan.MyNativeActivity66"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity67:
+        35f4e92 com.vphonegaga.titan/.MyNativeActivity67 filter 712063
+          Action: "com.vphonegaga.titan.MyNativeActivity67"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity68:
+        79b2460 com.vphonegaga.titan/.MyNativeActivity68 filter 463ed19
+          Action: "com.vphonegaga.titan.MyNativeActivity68"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity69:
+        b1fc1de com.vphonegaga.titan/.MyNativeActivity69 filter 94b5fbf
+          Action: "com.vphonegaga.titan.MyNativeActivity69"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity70:
+        8fe268c com.vphonegaga.titan/.MyNativeActivity70 filter 3d41d5
+          Action: "com.vphonegaga.titan.MyNativeActivity70"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity71:
+        3e21dea com.vphonegaga.titan/.MyNativeActivity71 filter 96038db
+          Action: "com.vphonegaga.titan.MyNativeActivity71"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity72:
+        3ad1f78 com.vphonegaga.titan/.MyNativeActivity72 filter f1d2651
+          Action: "com.vphonegaga.titan.MyNativeActivity72"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity73:
+        4bc2eb6 com.vphonegaga.titan/.MyNativeActivity73 filter 11f87b7
+          Action: "com.vphonegaga.titan.MyNativeActivity73"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity74:
+        450bb24 com.vphonegaga.titan/.MyNativeActivity74 filter 13cd68d
+          Action: "com.vphonegaga.titan.MyNativeActivity74"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity75:
+        e548042 com.vphonegaga.titan/.MyNativeActivity75 filter e1ae853
+          Action: "com.vphonegaga.titan.MyNativeActivity75"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity76:
+        7706590 com.vphonegaga.titan/.MyNativeActivity76 filter 72d4e89
+          Action: "com.vphonegaga.titan.MyNativeActivity76"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity77:
+        32e5e8e com.vphonegaga.titan/.MyNativeActivity77 filter b61b6af
+          Action: "com.vphonegaga.titan.MyNativeActivity77"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity78:
+        89e4abc com.vphonegaga.titan/.MyNativeActivity78 filter f934a45
+          Action: "com.vphonegaga.titan.MyNativeActivity78"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity79:
+        8b5d59a com.vphonegaga.titan/.MyNativeActivity79 filter b9d0ecb
+          Action: "com.vphonegaga.titan.MyNativeActivity79"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity80:
+        86356a8 com.vphonegaga.titan/.MyNativeActivity80 filter 4a345c1
+          Action: "com.vphonegaga.titan.MyNativeActivity80"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity81:
+        d0bb166 com.vphonegaga.titan/.MyNativeActivity81 filter 8ebcca7
+          Action: "com.vphonegaga.titan.MyNativeActivity81"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity82:
+        4eb3554 com.vphonegaga.titan/.MyNativeActivity82 filter 55d7cfd
+          Action: "com.vphonegaga.titan.MyNativeActivity82"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity83:
+        d917df2 com.vphonegaga.titan/.MyNativeActivity83 filter 67e8c43
+          Action: "com.vphonegaga.titan.MyNativeActivity83"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity84:
+        17052c0 com.vphonegaga.titan/.MyNativeActivity84 filter 689ebf9
+          Action: "com.vphonegaga.titan.MyNativeActivity84"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity85:
+        a35873e com.vphonegaga.titan/.MyNativeActivity85 filter ff3a99f
+          Action: "com.vphonegaga.titan.MyNativeActivity85"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity86:
+        867daec com.vphonegaga.titan/.MyNativeActivity86 filter 7744eb5
+          Action: "com.vphonegaga.titan.MyNativeActivity86"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity87:
+        17ed94a com.vphonegaga.titan/.MyNativeActivity87 filter 27340bb
+          Action: "com.vphonegaga.titan.MyNativeActivity87"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity88:
+        46db9d8 com.vphonegaga.titan/.MyNativeActivity88 filter 6682131
+          Action: "com.vphonegaga.titan.MyNativeActivity88"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity89:
+        1594016 com.vphonegaga.titan/.MyNativeActivity89 filter b8b2d97
+          Action: "com.vphonegaga.titan.MyNativeActivity89"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity90:
+        bf09b84 com.vphonegaga.titan/.MyNativeActivity90 filter ec9f6d
+          Action: "com.vphonegaga.titan.MyNativeActivity90"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity91:
+        8a147a2 com.vphonegaga.titan/.MyNativeActivity91 filter 9cb0c33
+          Action: "com.vphonegaga.titan.MyNativeActivity91"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity92:
+        b9debf0 com.vphonegaga.titan/.MyNativeActivity92 filter bc0c569
+          Action: "com.vphonegaga.titan.MyNativeActivity92"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity93:
+        5703bee com.vphonegaga.titan/.MyNativeActivity93 filter b20388f
+          Action: "com.vphonegaga.titan.MyNativeActivity93"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity94:
+        b8dd71c com.vphonegaga.titan/.MyNativeActivity94 filter e974f25
+          Action: "com.vphonegaga.titan.MyNativeActivity94"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity95:
+        c2828fa com.vphonegaga.titan/.MyNativeActivity95 filter 4f1ceab
+          Action: "com.vphonegaga.titan.MyNativeActivity95"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity96:
+        b2f4908 com.vphonegaga.titan/.MyNativeActivity96 filter f92b8a1
+          Action: "com.vphonegaga.titan.MyNativeActivity96"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity97:
+        33fdac6 com.vphonegaga.titan/.MyNativeActivity97 filter 1fcaa87
+          Action: "com.vphonegaga.titan.MyNativeActivity97"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity98:
+        ff3edb4 com.vphonegaga.titan/.MyNativeActivity98 filter a813ddd
+          Action: "com.vphonegaga.titan.MyNativeActivity98"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+      com.vphonegaga.titan.MyNativeActivity99:
+        fcedd52 com.vphonegaga.titan/.MyNativeActivity99 filter 1ef6823
+          Action: "com.vphonegaga.titan.MyNativeActivity99"
+          Category: "android.intent.category.CATEGORY_LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        c0df174 com.vphonegaga.titan/androidx.profileinstaller.ProfileInstallReceiver filter fd50ee3
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      com.vphonegaga.titan.vphone_manager_alarm_event:
+        e7bc886 com.vphonegaga.titan/.VPhoneAlarmReceiver filter f716547
+          Action: "com.vphonegaga.titan.vphone_manager_alarm_event"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        c0df174 com.vphonegaga.titan/androidx.profileinstaller.ProfileInstallReceiver filter 539569d
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        c0df174 com.vphonegaga.titan/androidx.profileinstaller.ProfileInstallReceiver filter c3be712
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        c0df174 com.vphonegaga.titan/androidx.profileinstaller.ProfileInstallReceiver filter ed2b0e0
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.vphonegaga.titan.IVPhoneInstance:
+        47dbc55 com.vphonegaga.titan/.VPhoneInstance1 filter 7a9466a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        683775b com.vphonegaga.titan/.VPhoneInstance2 filter fb9bbf8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        32ac8d1 com.vphonegaga.titan/.VPhoneInstance3 filter 50d5f36
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3782e37 com.vphonegaga.titan/.VPhoneInstance4 filter dca9fa4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8c2210d com.vphonegaga.titan/.VPhoneInstance5 filter dc838c2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        79776d3 com.vphonegaga.titan/.VPhoneInstance6 filter be41210
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5fcc109 com.vphonegaga.titan/.VPhoneInstance7 filter 5651f0e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e58ad2f com.vphonegaga.titan/.VPhoneInstance8 filter 1e03f3c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        42764c5 com.vphonegaga.titan/.VPhoneInstance9 filter ad81e1a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        94ced4b com.vphonegaga.titan/.VPhoneInstance10 filter 9101328
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a9e8841 com.vphonegaga.titan/.VPhoneInstance11 filter 64a01e6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7fb1327 com.vphonegaga.titan/.VPhoneInstance12 filter ce739d4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a677d com.vphonegaga.titan/.VPhoneInstance13 filter 7a45672
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        17bbac3 com.vphonegaga.titan/.VPhoneInstance14 filter a681f40
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        35afe79 com.vphonegaga.titan/.VPhoneInstance15 filter 1dd67be
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bd5401f com.vphonegaga.titan/.VPhoneInstance16 filter a4fef6c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8840935 com.vphonegaga.titan/.VPhoneInstance17 filter f0441ca
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d17bf3b com.vphonegaga.titan/.VPhoneInstance18 filter 2029658
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4f903b1 com.vphonegaga.titan/.VPhoneInstance19 filter 90cb096
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2391417 com.vphonegaga.titan/.VPhoneInstance20 filter 736c004
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7e929ed com.vphonegaga.titan/.VPhoneInstance21 filter 35b4022
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7b0dab3 com.vphonegaga.titan/.VPhoneInstance22 filter 261d870
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a3b77e9 com.vphonegaga.titan/.VPhoneInstance23 filter 1113c6e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fd46f0f com.vphonegaga.titan/.VPhoneInstance24 filter be40b9c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        24aa9a5 com.vphonegaga.titan/.VPhoneInstance25 filter 418b17a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2f2ed2b com.vphonegaga.titan/.VPhoneInstance26 filter ff44588
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7613b21 com.vphonegaga.titan/.VPhoneInstance27 filter f06b46
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5313107 com.vphonegaga.titan/.VPhoneInstance28 filter 54c3234
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f5685d com.vphonegaga.titan/.VPhoneInstance29 filter 337f5d2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e25d6a3 com.vphonegaga.titan/.VPhoneInstance30 filter 2943da0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        da52d59 com.vphonegaga.titan/.VPhoneInstance31 filter efb9d1e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e3539ff com.vphonegaga.titan/.VPhoneInstance32 filter e8f93cc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        df24615 com.vphonegaga.titan/.VPhoneInstance33 filter ac06d2a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        dad771b com.vphonegaga.titan/.VPhoneInstance34 filter 70820b8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ebe2e91 com.vphonegaga.titan/.VPhoneInstance35 filter e5031f6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1a269f7 com.vphonegaga.titan/.VPhoneInstance36 filter a7a9064
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f8622cd com.vphonegaga.titan/.VPhoneInstance37 filter 2457782
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        289ae93 com.vphonegaga.titan/.VPhoneInstance38 filter 824ed0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5f1ec9 com.vphonegaga.titan/.VPhoneInstance39 filter c5789ce
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        96a0ef com.vphonegaga.titan/.VPhoneInstance40 filter d0587fc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3b1de85 com.vphonegaga.titan/.VPhoneInstance41 filter 46674da
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1d65d0b com.vphonegaga.titan/.VPhoneInstance42 filter a2127e8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fb6de01 com.vphonegaga.titan/.VPhoneInstance43 filter e4704a6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        60bbee7 com.vphonegaga.titan/.VPhoneInstance44 filter 4d4da94
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bb2593d com.vphonegaga.titan/.VPhoneInstance45 filter 44ec532
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c4b6283 com.vphonegaga.titan/.VPhoneInstance46 filter 86f0c00
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4f04c39 com.vphonegaga.titan/.VPhoneInstance47 filter ea0027e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        657a3df com.vphonegaga.titan/.VPhoneInstance48 filter 4b8e82c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        78072f5 com.vphonegaga.titan/.VPhoneInstance49 filter 335c88a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5bc9efb com.vphonegaga.titan/.VPhoneInstance50 filter ae25b18
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6b24971 com.vphonegaga.titan/.VPhoneInstance51 filter aafe356
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        eac2fd7 com.vphonegaga.titan/.VPhoneInstance52 filter d2e10c4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1510bad com.vphonegaga.titan/.VPhoneInstance53 filter 5dedee2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c99f273 com.vphonegaga.titan/.VPhoneInstance54 filter d5d7530
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d9fb5a9 com.vphonegaga.titan/.VPhoneInstance55 filter 10072e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        49742cf com.vphonegaga.titan/.VPhoneInstance56 filter 5dcb45c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9150365 com.vphonegaga.titan/.VPhoneInstance57 filter a19683a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        16f3ceb com.vphonegaga.titan/.VPhoneInstance58 filter 9aeba48
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7d770e1 com.vphonegaga.titan/.VPhoneInstance59 filter a25ce06
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        582bcc7 com.vphonegaga.titan/.VPhoneInstance60 filter 71932f4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ff93a1d com.vphonegaga.titan/.VPhoneInstance61 filter c40c492
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e645e63 com.vphonegaga.titan/.VPhoneInstance62 filter 9108a60
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c745b19 com.vphonegaga.titan/.VPhoneInstance63 filter fa297de
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6347dbf com.vphonegaga.titan/.VPhoneInstance64 filter 363ec8c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3e68fd5 com.vphonegaga.titan/.VPhoneInstance65 filter cbc53ea
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ebd36db com.vphonegaga.titan/.VPhoneInstance66 filter 5a94578
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f0d5451 com.vphonegaga.titan/.VPhoneInstance67 filter 3c4b6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        24e65b7 com.vphonegaga.titan/.VPhoneInstance68 filter e94124
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b01e48d com.vphonegaga.titan/.VPhoneInstance69 filter 57f7642
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        659a653 com.vphonegaga.titan/.VPhoneInstance70 filter c0b4b90
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3353c89 com.vphonegaga.titan/.VPhoneInstance71 filter 112b48e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bce54af com.vphonegaga.titan/.VPhoneInstance72 filter 30190bc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f2c1845 com.vphonegaga.titan/.VPhoneInstance73 filter f898b9a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9358ccb com.vphonegaga.titan/.VPhoneInstance74 filter cb4fca8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ffaf3c1 com.vphonegaga.titan/.VPhoneInstance75 filter c64c766
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a8e2aa7 com.vphonegaga.titan/.VPhoneInstance76 filter 3b13b54
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9820afd com.vphonegaga.titan/.VPhoneInstance77 filter 865f3f2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2e8ca43 com.vphonegaga.titan/.VPhoneInstance78 filter d90b8c0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        36959f9 com.vphonegaga.titan/.VPhoneInstance79 filter cdb5d3e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bc3c79f com.vphonegaga.titan/.VPhoneInstance80 filter d28a0ec
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ddc9cb5 com.vphonegaga.titan/.VPhoneInstance81 filter 7ac0f4a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e273ebb com.vphonegaga.titan/.VPhoneInstance82 filter b74dfd8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6074f31 com.vphonegaga.titan/.VPhoneInstance83 filter c23d616
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1810b97 com.vphonegaga.titan/.VPhoneInstance84 filter 3442184
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        650ad6d com.vphonegaga.titan/.VPhoneInstance85 filter 47f3da2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c40ca33 com.vphonegaga.titan/.VPhoneInstance86 filter ba3d1f0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e57b369 com.vphonegaga.titan/.VPhoneInstance87 filter 3791ee
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        233d68f com.vphonegaga.titan/.VPhoneInstance88 filter d0c1d1c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        eaf1d25 com.vphonegaga.titan/.VPhoneInstance89 filter b0edefa
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ca14cab com.vphonegaga.titan/.VPhoneInstance90 filter d4bef08
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        45966a1 com.vphonegaga.titan/.VPhoneInstance91 filter 8dbf0c6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8260887 com.vphonegaga.titan/.VPhoneInstance92 filter e34f3b4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4cbdd com.vphonegaga.titan/.VPhoneInstance93 filter 2165352
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        450a623 com.vphonegaga.titan/.VPhoneInstance94 filter b079720
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        50748d9 com.vphonegaga.titan/.VPhoneInstance95 filter d22529e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fd817f com.vphonegaga.titan/.VPhoneInstance96 filter 9f054c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c1a9995 com.vphonegaga.titan/.VPhoneInstance97 filter 5cfaaa
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        572b69b com.vphonegaga.titan/.VPhoneInstance98 filter c5d2a38
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5d83a11 com.vphonegaga.titan/.VPhoneInstance99 filter 8e81776
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d3c2177 com.vphonegaga.titan/.VPhoneInstance100 filter dd6b1e4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8f5664d com.vphonegaga.titan/.VPhoneInstance101 filter 2363502
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6c75e13 com.vphonegaga.titan/.VPhoneInstance102 filter 73f0850
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        83f1a49 com.vphonegaga.titan/.VPhoneInstance103 filter a569f4e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fbfc86f com.vphonegaga.titan/.VPhoneInstance104 filter 894597c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c561205 com.vphonegaga.titan/.VPhoneInstance105 filter f01625a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b2a7c8b com.vphonegaga.titan/.VPhoneInstance106 filter 18b9168
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d2ac981 com.vphonegaga.titan/.VPhoneInstance107 filter f634a26
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d425667 com.vphonegaga.titan/.VPhoneInstance108 filter 63c5c14
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7397cbd com.vphonegaga.titan/.VPhoneInstance109 filter ea9e2b2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        913f203 com.vphonegaga.titan/.VPhoneInstance110 filter 28d2580
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        88627b9 com.vphonegaga.titan/.VPhoneInstance111 filter 34f77fe
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bd9ab5f com.vphonegaga.titan/.VPhoneInstance112 filter 85f19ac
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1588675 com.vphonegaga.titan/.VPhoneInstance113 filter f27160a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2179e7b com.vphonegaga.titan/.VPhoneInstance114 filter 47a2498
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4b814f1 com.vphonegaga.titan/.VPhoneInstance115 filter c2888d6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        277a757 com.vphonegaga.titan/.VPhoneInstance116 filter 638f244
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4a80f2d com.vphonegaga.titan/.VPhoneInstance117 filter 9fc5c62
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a6561f3 com.vphonegaga.titan/.VPhoneInstance118 filter 5f4eeb0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6237129 com.vphonegaga.titan/.VPhoneInstance119 filter 847dcae
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        86a2a4f com.vphonegaga.titan/.VPhoneInstance120 filter 63245dc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8d8f6e5 com.vphonegaga.titan/.VPhoneInstance121 filter 9b915ba
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        491c6b com.vphonegaga.titan/.VPhoneInstance122 filter b8be3c8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ea71c61 com.vphonegaga.titan/.VPhoneInstance123 filter bd2d386
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4db1447 com.vphonegaga.titan/.VPhoneInstance124 filter 75f7474
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ed81d9d com.vphonegaga.titan/.VPhoneInstance125 filter f78a212
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3aaade3 com.vphonegaga.titan/.VPhoneInstance126 filter 13963e0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        11df699 com.vphonegaga.titan/.VPhoneInstance127 filter e3acd5e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e50453f com.vphonegaga.titan/.VPhoneInstance128 filter b00de0c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c4e6355 com.vphonegaga.titan/.VPhoneInstance129 filter 862616a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d8df65b com.vphonegaga.titan/.VPhoneInstance130 filter be3cef8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4dedfd1 com.vphonegaga.titan/.VPhoneInstance131 filter 7bd2a36
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a2b9d37 com.vphonegaga.titan/.VPhoneInstance132 filter e02e2a4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        720a80d com.vphonegaga.titan/.VPhoneInstance133 filter 329b3c2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        792d5d3 com.vphonegaga.titan/.VPhoneInstance134 filter add8510
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        93cb809 com.vphonegaga.titan/.VPhoneInstance135 filter ee34a0e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c2afc2f com.vphonegaga.titan/.VPhoneInstance136 filter 27de23c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        efcbc5 com.vphonegaga.titan/.VPhoneInstance137 filter 58df91a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3752c4b com.vphonegaga.titan/.VPhoneInstance138 filter 964e628
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9065f41 com.vphonegaga.titan/.VPhoneInstance139 filter 6028ce6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        5e84227 com.vphonegaga.titan/.VPhoneInstance140 filter 9363cd4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        298ae7d com.vphonegaga.titan/.VPhoneInstance141 filter 1da9172
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        28cd9c3 com.vphonegaga.titan/.VPhoneInstance142 filter 245240
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e06b579 com.vphonegaga.titan/.VPhoneInstance143 filter 8bc52be
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6594f1f com.vphonegaga.titan/.VPhoneInstance144 filter b1c526c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7b43035 com.vphonegaga.titan/.VPhoneInstance145 filter c66dcca
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d4dbe3b com.vphonegaga.titan/.VPhoneInstance146 filter 6b22958
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4849ab1 com.vphonegaga.titan/.VPhoneInstance147 filter 97dfb96
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9500317 com.vphonegaga.titan/.VPhoneInstance148 filter 2cc8304
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a1730ed com.vphonegaga.titan/.VPhoneInstance149 filter 1163b22
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ac7b9b3 com.vphonegaga.titan/.VPhoneInstance150 filter 510cb70
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ec2eee9 com.vphonegaga.titan/.VPhoneInstance151 filter f00e76e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6fa3e0f com.vphonegaga.titan/.VPhoneInstance152 filter 60f2e9c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d5290a5 com.vphonegaga.titan/.VPhoneInstance153 filter 8d80c7a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        826ac2b com.vphonegaga.titan/.VPhoneInstance154 filter 52e9888
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        8809221 com.vphonegaga.titan/.VPhoneInstance155 filter 1ca7646
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        361e007 com.vphonegaga.titan/.VPhoneInstance156 filter f58b534
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a332f5d com.vphonegaga.titan/.VPhoneInstance157 filter f27b0d2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3275a3 com.vphonegaga.titan/.VPhoneInstance158 filter 465f0a0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a786459 com.vphonegaga.titan/.VPhoneInstance159 filter 9ac081e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        decc8ff com.vphonegaga.titan/.VPhoneInstance160 filter 74976cc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a41ed15 com.vphonegaga.titan/.VPhoneInstance161 filter 78c882a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2cef61b com.vphonegaga.titan/.VPhoneInstance162 filter 4fd33b8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        de14591 com.vphonegaga.titan/.VPhoneInstance163 filter b42fcf6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        dcd8f7 com.vphonegaga.titan/.VPhoneInstance164 filter e2dd364
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        343a9cd com.vphonegaga.titan/.VPhoneInstance165 filter 319f282
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c7c0d93 com.vphonegaga.titan/.VPhoneInstance166 filter fa6c1d0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fee15c9 com.vphonegaga.titan/.VPhoneInstance167 filter 578b4ce
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        cfefef com.vphonegaga.titan/.VPhoneInstance168 filter 57e2afc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        2b94585 com.vphonegaga.titan/.VPhoneInstance169 filter 5ef4fda
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        dd59c0b com.vphonegaga.titan/.VPhoneInstance170 filter 500fae8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        54db501 com.vphonegaga.titan/.VPhoneInstance171 filter f028fa6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c3fede7 com.vphonegaga.titan/.VPhoneInstance172 filter 95edd94
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        95fa03d com.vphonegaga.titan/.VPhoneInstance173 filter cb80032
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3138183 com.vphonegaga.titan/.VPhoneInstance174 filter f163f00
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        dab0339 com.vphonegaga.titan/.VPhoneInstance175 filter 3e1ed7e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b02b2df com.vphonegaga.titan/.VPhoneInstance176 filter a204b2c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6af99f5 com.vphonegaga.titan/.VPhoneInstance177 filter 22b638a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b899dfb com.vphonegaga.titan/.VPhoneInstance178 filter 2dcee18
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        72ce071 com.vphonegaga.titan/.VPhoneInstance179 filter 2e42e56
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        dca1ed7 com.vphonegaga.titan/.VPhoneInstance180 filter 5bed3c4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        45e12ad com.vphonegaga.titan/.VPhoneInstance181 filter 48cd9e2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        127d173 com.vphonegaga.titan/.VPhoneInstance182 filter 1b76830
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1f62ca9 com.vphonegaga.titan/.VPhoneInstance183 filter b22b22e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        da411cf com.vphonegaga.titan/.VPhoneInstance184 filter 162d75c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1dbea65 com.vphonegaga.titan/.VPhoneInstance185 filter b2bc33a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ff9fbeb com.vphonegaga.titan/.VPhoneInstance186 filter af40d48
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3a5c7e1 com.vphonegaga.titan/.VPhoneInstance187 filter 982d906
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b7a6bc7 com.vphonegaga.titan/.VPhoneInstance188 filter 2e0b5f4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fd6011d com.vphonegaga.titan/.VPhoneInstance189 filter be37f92
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        da7fd63 com.vphonegaga.titan/.VPhoneInstance190 filter d4d3d60
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ad69219 com.vphonegaga.titan/.VPhoneInstance191 filter 63602de
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f930cbf com.vphonegaga.titan/.VPhoneInstance192 filter a38cf8c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bb536d5 com.vphonegaga.titan/.VPhoneInstance193 filter 9b6eea
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f5b5db com.vphonegaga.titan/.VPhoneInstance194 filter 8695878
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        29f6b51 com.vphonegaga.titan/.VPhoneInstance195 filter 2398fb6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        90fd4b7 com.vphonegaga.titan/.VPhoneInstance196 filter b178424
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        b1e6b8d com.vphonegaga.titan/.VPhoneInstance197 filter cc6f142
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        9430553 com.vphonegaga.titan/.VPhoneInstance198 filter e5abe90
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6133389 com.vphonegaga.titan/.VPhoneInstance199 filter 4d6df8e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d6ea3af com.vphonegaga.titan/.VPhoneInstance200 filter 65533bc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7727f45 com.vphonegaga.titan/.VPhoneInstance201 filter 2e5669a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        60bcbcb com.vphonegaga.titan/.VPhoneInstance202 filter 51fcfa8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3c0cac1 com.vphonegaga.titan/.VPhoneInstance203 filter 9235266
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        80959a7 com.vphonegaga.titan/.VPhoneInstance204 filter 3763e54
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        94e51fd com.vphonegaga.titan/.VPhoneInstance205 filter a022ef2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e67e943 com.vphonegaga.titan/.VPhoneInstance206 filter 822ebc0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        13310f9 com.vphonegaga.titan/.VPhoneInstance207 filter b80483e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        995d69f com.vphonegaga.titan/.VPhoneInstance208 filter a2b03ec
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        40ac3b5 com.vphonegaga.titan/.VPhoneInstance209 filter 334aa4a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        88b3dbb com.vphonegaga.titan/.VPhoneInstance210 filter 9ba72d8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e70e631 com.vphonegaga.titan/.VPhoneInstance211 filter 71b2116
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7a5fa97 com.vphonegaga.titan/.VPhoneInstance212 filter bcfe484
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        13cb46d com.vphonegaga.titan/.VPhoneInstance213 filter f2038a2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        145a933 com.vphonegaga.titan/.VPhoneInstance214 filter 4a8c4f0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        97d2a69 com.vphonegaga.titan/.VPhoneInstance215 filter 36d3cee
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c27a58f com.vphonegaga.titan/.VPhoneInstance216 filter ced401c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c350425 com.vphonegaga.titan/.VPhoneInstance217 filter 37439fa
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3830bab com.vphonegaga.titan/.VPhoneInstance218 filter d9c4208
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1d6bda1 com.vphonegaga.titan/.VPhoneInstance219 filter 1bbfbc6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4e4b787 com.vphonegaga.titan/.VPhoneInstance220 filter eb776b4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        d8092dd com.vphonegaga.titan/.VPhoneInstance221 filter 6c0e52
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        fcb4523 com.vphonegaga.titan/.VPhoneInstance222 filter 4af4a20
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        bf87fd9 com.vphonegaga.titan/.VPhoneInstance223 filter a98bd9e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        303107f com.vphonegaga.titan/.VPhoneInstance224 filter 88ee84c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        6684095 com.vphonegaga.titan/.VPhoneInstance225 filter 64f15aa
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        3c2359b com.vphonegaga.titan/.VPhoneInstance226 filter 6e83d38
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4d95111 com.vphonegaga.titan/.VPhoneInstance227 filter b60e276
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a849077 com.vphonegaga.titan/.VPhoneInstance228 filter 17ff4e4
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c70ed4d com.vphonegaga.titan/.VPhoneInstance229 filter af0b002
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1a7bd13 com.vphonegaga.titan/.VPhoneInstance230 filter fb97b50
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        56c1149 com.vphonegaga.titan/.VPhoneInstance231 filter 3bdca4e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1c7176f com.vphonegaga.titan/.VPhoneInstance232 filter 9c2fc7c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4db7905 com.vphonegaga.titan/.VPhoneInstance233 filter f303d5a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7d7bb8b com.vphonegaga.titan/.VPhoneInstance234 filter a816468
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        61fa081 com.vphonegaga.titan/.VPhoneInstance235 filter 324d526
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1048567 com.vphonegaga.titan/.VPhoneInstance236 filter 43c5f14
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        24c3bd com.vphonegaga.titan/.VPhoneInstance237 filter 4791db2
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        84a1103 com.vphonegaga.titan/.VPhoneInstance238 filter 40a5880
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        25edeb9 com.vphonegaga.titan/.VPhoneInstance239 filter 65762fe
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        1d2ba5f com.vphonegaga.titan/.VPhoneInstance240 filter ffc7cac
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        585ad75 com.vphonegaga.titan/.VPhoneInstance241 filter 242b10a
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        129d7b com.vphonegaga.titan/.VPhoneInstance242 filter c0ab798
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        c10abf1 com.vphonegaga.titan/.VPhoneInstance243 filter 4e2d3d6
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ea39657 com.vphonegaga.titan/.VPhoneInstance244 filter 1bfb544
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e73162d com.vphonegaga.titan/.VPhoneInstance245 filter b905762
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        ee140f3 com.vphonegaga.titan/.VPhoneInstance246 filter 6a4e1b0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f17e829 com.vphonegaga.titan/.VPhoneInstance247 filter ea087ae
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        244f94f com.vphonegaga.titan/.VPhoneInstance248 filter d6e68dc
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        21ddde5 com.vphonegaga.titan/.VPhoneInstance249 filter 47170ba
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        e81db6b com.vphonegaga.titan/.VPhoneInstance250 filter de736c8
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        4d37361 com.vphonegaga.titan/.VPhoneInstance251 filter 935de86
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        760c347 com.vphonegaga.titan/.VPhoneInstance252 filter f9cf774
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        f2e49d com.vphonegaga.titan/.VPhoneInstance253 filter 7815d12
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        a5c4ce3 com.vphonegaga.titan/.VPhoneInstance254 filter 34c16e0
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        79e2d99 com.vphonegaga.titan/.VPhoneInstance255 filter d94385e
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+        7fcd43f com.vphonegaga.titan/.VPhoneInstance256 filter 70bc10c
+          Action: "com.vphonegaga.titan.IVPhoneInstance"
+      android.net.VpnService:
+        ed9bf99 com.vphonegaga.titan/.MyVpnService filter 46d625e permission android.permission.BIND_VPN_SERVICE
+          Action: "android.net.VpnService"
+      com.ss.android.socialbase.downloader.remote:
+        1b0a55 com.vphonegaga.titan/com.byazt.lj.CSJIndependentProcessDownloadService filter b677c6a
+          Action: "com.ss.android.socialbase.downloader.remote"
+      com.vphonegaga.titan.IVPhoneManager:
+        93fb63f com.vphonegaga.titan/.VPhoneManager filter d61fb0c permission android.permission.FOREGROUND_SERVICE_DATA_SYNC
+          Action: "com.vphonegaga.titan.IVPhoneManager"
+      com.vphonegaga.titan.andpermission.bridge:
+        6f4755b com.vphonegaga.titan/com.yanzhenjie.permission.bridge.BridgeService filter 139e1f8 permission com.vphonegaga.titan.andpermission.bridge
+          Action: "com.vphonegaga.titan.andpermission.bridge"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.vphonegaga.titan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (741c24c):
+    sourcePackage=com.vphonegaga.titan
+    uid=10313 gids=[] type=0 prot=signature
+    perm=PermissionInfo{dc02b34 com.vphonegaga.titan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Permissions:
+  Permission [com.vphonegaga.titan.andpermission.bridge] (2fb1295):
+    sourcePackage=com.vphonegaga.titan
+    uid=10313 gids=[] type=0 prot=signature
+    perm=PermissionInfo{9316d2 com.vphonegaga.titan.andpermission.bridge}
+    flags=0x0
+
+Permissions:
+  Permission [com.vphonegaga.titan.openadsdk.permission.TT_PANGOLIN] (8ce7faa):
+    sourcePackage=com.vphonegaga.titan
+    uid=10313 gids=[] type=0 prot=signature
+    perm=PermissionInfo{cec6a0 com.vphonegaga.titan.openadsdk.permission.TT_PANGOLIN}
+    flags=0x0
+
+Registered ContentProviders:
+  com.vphonegaga.titan/com.byazt.bz.MainServerManager:
+    Provider{84f8259 com.vphonegaga.titan/com.byazt.bz.MainServerManager}
+  com.vphonegaga.titan/.TAuthFileProvider:
+    Provider{d67ce1e com.vphonegaga.titan/.TAuthFileProvider}
+  com.vphonegaga.titan/com.byazt.ewn.MainServerManager:
+    Provider{f3416ff com.vphonegaga.titan/com.byazt.ewn.MainServerManager}
+  com.vphonegaga.titan/androidx.startup.InitializationProvider:
+    Provider{69accc com.vphonegaga.titan/androidx.startup.InitializationProvider}
+  com.vphonegaga.titan/com.byted.live.lite.ServerManager_push:
+    Provider{16ceb15 com.vphonegaga.titan/com.byted.live.lite.ServerManager_push}
+  com.vphonegaga.titan/com.byazt.ae.FileProvider:
+    Provider{23eae2a com.vphonegaga.titan/com.byazt.ae.FileProvider}
+  com.vphonegaga.titan/com.yanzhenjie.permission.FileProvider:
+    Provider{c3d241b com.vphonegaga.titan/com.yanzhenjie.permission.FileProvider}
+  com.vphonegaga.titan/com.xuexiang.xupdate.utils.UpdateFileProvider:
+    Provider{eeac9b8 com.vphonegaga.titan/com.xuexiang.xupdate.utils.UpdateFileProvider}
+  com.vphonegaga.titan/com.byted.live.lite.ServerManager_downloader:
+    Provider{fbe2391 com.vphonegaga.titan/com.byted.live.lite.ServerManager_downloader}
+  com.vphonegaga.titan/.ShareFileProvider:
+    Provider{5f182f6 com.vphonegaga.titan/.ShareFileProvider}
+  com.vphonegaga.titan/com.bytedance.android.openliveplugin.process.server.LiveServerManager:
+    Provider{dffe6f7 com.vphonegaga.titan/com.bytedance.android.openliveplugin.process.server.LiveServerManager}
+  com.vphonegaga.titan/com.bytedance.sdk.openadsdk.TTFileProvider:
+    Provider{85ec964 com.vphonegaga.titan/com.bytedance.sdk.openadsdk.TTFileProvider}
+  com.vphonegaga.titan/com.byazt.bdh.MainProcessProviderProxy:
+    Provider{91067cd com.vphonegaga.titan/com.byazt.bdh.MainProcessProviderProxy}
+  com.vphonegaga.titan/com.byazt.bz.DownloaderServerManager:
+    Provider{12ad882 com.vphonegaga.titan/com.byazt.bz.DownloaderServerManager}
+  com.vphonegaga.titan/com.byazt.byx.TTMultiProvider:
+    Provider{3c1fb93 com.vphonegaga.titan/com.byazt.byx.TTMultiProvider}
+  com.vphonegaga.titan/com.byted.live.lite.ServerManager_bytelive:
+    Provider{af117d0 com.vphonegaga.titan/com.byted.live.lite.ServerManager_bytelive}
+
+ContentProvider Authorities:
+  [com.vphonegaga.titan.pangle.fileprovider]:
+    Provider{23eae2a com.vphonegaga.titan/com.byazt.ae.FileProvider}
+      applicationInfo=ApplicationInfo{24e579b com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.servermanager.bytelive.com.byted.live.lite]:
+    Provider{af117d0 com.vphonegaga.titan/com.byted.live.lite.ServerManager_bytelive}
+      applicationInfo=ApplicationInfo{6eeb738 com.vphonegaga.titan}
+  [com.vphonegaga.titan.TAuthFileProvider]:
+    Provider{d67ce1e com.vphonegaga.titan/.TAuthFileProvider}
+      applicationInfo=ApplicationInfo{cc74311 com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.servermanager.main]:
+    Provider{84f8259 com.vphonegaga.titan/com.byazt.bz.MainServerManager}
+      applicationInfo=ApplicationInfo{76cec76 com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.servermanager.downloader.com.bytedance.sdk.openadsdk.adhost]:
+    Provider{12ad882 com.vphonegaga.titan/com.byazt.bz.DownloaderServerManager}
+      applicationInfo=ApplicationInfo{2b0d277 com.vphonegaga.titan}
+  [com.vphonegaga.titan.bytedance.android.openliveplugin.process.server.LiveServerManager]:
+    Provider{dffe6f7 com.vphonegaga.titan/com.bytedance.android.openliveplugin.process.server.LiveServerManager}
+      applicationInfo=ApplicationInfo{4740ee4 com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.servermanager.push.com.byted.live.lite]:
+    Provider{16ceb15 com.vphonegaga.titan/com.byted.live.lite.ServerManager_push}
+      applicationInfo=ApplicationInfo{a4bff4d com.vphonegaga.titan}
+  [com.vphonegaga.titan.ShareFileProvider]:
+    Provider{5f182f6 com.vphonegaga.titan/.ShareFileProvider}
+      applicationInfo=ApplicationInfo{cb35a02 com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.provider.proxy.main]:
+    Provider{91067cd com.vphonegaga.titan/com.byazt.bdh.MainProcessProviderProxy}
+      applicationInfo=ApplicationInfo{d561f13 com.vphonegaga.titan}
+  [com.vphonegaga.titan.updateFileProvider]:
+    Provider{eeac9b8 com.vphonegaga.titan/com.xuexiang.xupdate.utils.UpdateFileProvider}
+      applicationInfo=ApplicationInfo{6d53550 com.vphonegaga.titan}
+  [com.vphonegaga.titan.file.path.share]:
+    Provider{c3d241b com.vphonegaga.titan/com.yanzhenjie.permission.FileProvider}
+      applicationInfo=ApplicationInfo{ae64349 com.vphonegaga.titan}
+  [com.vphonegaga.titan.androidx-startup]:
+    Provider{69accc com.vphonegaga.titan/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{1144e com.vphonegaga.titan}
+  [com.vphonegaga.titan.pangle.servermanager.downloader.com.byted.live.lite]:
+    Provider{fbe2391 com.vphonegaga.titan/com.byted.live.lite.ServerManager_downloader}
+      applicationInfo=ApplicationInfo{6f9996f com.vphonegaga.titan}
+  [com.vphonegaga.titan.TTMultiProvider]:
+    Provider{3c1fb93 com.vphonegaga.titan/com.byazt.byx.TTMultiProvider}
+      applicationInfo=ApplicationInfo{fe0567c com.vphonegaga.titan}
+  [com.vphonegaga.titan.TTFileProvider]:
+    Provider{85ec964 com.vphonegaga.titan/com.bytedance.sdk.openadsdk.TTFileProvider}
+      applicationInfo=ApplicationInfo{cc6cb05 com.vphonegaga.titan}
+
+Key Set Manager:
+  [com.vphonegaga.titan]
+      Signing KeySets: 189
+
+Packages:
+  Package [com.vphonegaga.titan] (d5e275a):
+    appId=10313
+    pkg=Package{9692139 com.vphonegaga.titan}
+    codePath=/data/app/~~akXnKSJ9l9Z-a5MPy9B96g==/com.vphonegaga.titan-Kvn3N9CYD4S1zkZKRsMr5w==
+    resourcePath=/data/app/~~akXnKSJ9l9Z-a5MPy9B96g==/com.vphonegaga.titan-Kvn3N9CYD4S1zkZKRsMr5w==
+    legacyNativeLibraryDir=/data/app/~~akXnKSJ9l9Z-a5MPy9B96g==/com.vphonegaga.titan-Kvn3N9CYD4S1zkZKRsMr5w==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=6816 minSdk=23 targetSdk=36
+    uses-metavr-sdk=[minApiVersion=-1 (not set), targetApiVersion=-1 (not set)]
+    minExtensionVersions=[]
+    versionName=5.2.1
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    privateFlagsExt=[ PROFILEABLE ]
+    forceQueryable=false
+    queriesPackages=[com.tencent.mm, com.eg.android.AlipayGphone, com.eg.android.AlipayGphoneRC, hk.alipay.wallet, hk.alipay.walletRC, com.ss.android.ugc.aweme, com.ss.android.ugc.aweme.lite]
+    queriesIntents=[Intent { act=* dat=tbopen:/... }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:/... }]
+    dataDir=/data/user/0/com.vphonegaga.titan
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      org.apache.http.legacy
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-10-21 10:06:29
+    lastUpdateTime=2026-10-21 10:06:31
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    signatures=PackageSignatures{4f8b37e version:3, signatures:[c416ac6d], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP LARGE_HEAP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.vphonegaga.titan.openadsdk.permission.TT_PANGOLIN: prot=signature
+      com.vphonegaga.titan.andpermission.bridge: prot=signature
+      com.vphonegaga.titan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      com.vphonegaga.titan.openadsdk.permission.TT_PANGOLIN
+      android.permission.READ_MEDIA_IMAGES
+      android.permission.MANAGE_EXTERNAL_STORAGE
+      android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.POST_NOTIFICATIONS
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.SCHEDULE_EXACT_ALARM
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.SYSTEM_OVERLAY_WINDOW
+      android.permission.CAMERA
+      android.permission.READ_PHONE_STATE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS
+      android.permission.RECORD_AUDIO
+      android.permission.VIBRATE
+      android.permission.INTERNET
+      android.permission.REORDER_TASKS
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.FOREGROUND_SERVICE
+      android.permission.WAKE_LOCK
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.WRITE_SETTINGS
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.ACTIVITY_RECOGNITION
+      android.permission.FOREGROUND_SERVICE_LOCATION
+      android.permission.FOREGROUND_SERVICE_DATA_SYNC
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+      android.permission.INSTALL_PACKAGES
+      com.google.android.gms.permission.AD_ID
+      freemme.permission.msa
+      com.asus.msa.SupplementaryDID.ACCESS
+      com.vphonegaga.titan.andpermission.bridge
+      com.vphonegaga.titan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+      horizonos.permission.AVATAR_CAMERA
+      horizonos.permission.HEADSET_CAMERA
+    install permissions:
+      android.permission.WRITE_SETTINGS: granted=false
+      com.vphonegaga.titan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=false
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.INSTALL_PACKAGES: granted=false
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.FOREGROUND_SERVICE_LOCATION: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED: granted=true
+      android.permission.ACCESS_LOCATION_EXTRA_COMMANDS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=false
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE_DATA_SYNC: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=false
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK: granted=true
+      android.permission.VIBRATE: granted=true
+      com.vphonegaga.titan.andpermission.bridge: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=false
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      com.vphonegaga.titan.openadsdk.permission.TT_PANGOLIN: granted=true
+    User 0: ceDataInode=3801993 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2026-10-21 10:06:31
+      uninstallReason=0
+      gids=[3003]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_MEDIA_VISUAL_USER_SELECTED: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_MEDIA_IMAGES: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.CAMERA: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        horizonos.permission.HEADSET_CAMERA: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACTIVITY_RECOGNITION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        horizonos.permission.AVATAR_CAMERA: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.oculus.oemconfig:
+      com.vphonegaga.titan
+    com.apkpure.aegon:
+      com.vphonegaga.titan
+    com.oculus.q4bservice:
+      com.vphonegaga.titan
+    com.meta.handseducationmodule:
+      com.vphonegaga.titan
+    ai.perplexity.app.android:
+      com.vphonegaga.titan
+    com.larus.nova:
+      com.vphonegaga.titan
+    com.kingsoft:
+      com.vphonegaga.titan
+    com.clone.android.dual.space:
+      com.vphonegaga.titan
+    com.vphonegaga.titan:
+      com.igalia.wolvic
+      com.apkpure.aegon
+      com.oculus.browser
+      com.mrf.rockvr.moonplayer
+      com.deovr.gearvr
+      com.microsoft.emmx
+      com.gbox.android
+  queryable via interaction:
+    User 0:
+      [android,com.oculus.nux.ota,com.oculus.linefrequencyservice,com.oculus.externalstorage,com.android.keychain,com.android.inputdevices,com.oculus.os.vrlockscreen,com.oculus.notification_proxy,com.oculus.os.chargecontrol,com.oculus.deviceauthserver,com.oculus.micservice,com.oculus.bugreportuploader,com.oculus.companion.server,com.android.localtransport,com.oculus.os.cm,com.oculus.externaldisplayservice,com.android.server.telecom,com.oculus.preshutdowntaskservice,com.android.location.fused,com.oculus.appsafety,com.oculus.connectivity.bluetooth,horizonos.platform,com.android.providers.settings,com.oculus.labservice,oculus.platform,com.oculus.bugreportservice,com.android.settings]:
+        com.vphonegaga.titan
+      android.ext.services:
+        com.vphonegaga.titan
+      com.oculus.vrshell:
+        com.vphonegaga.titan
+  queryable via uses-library:
+
+Dexopt state:
+  [com.vphonegaga.titan]
+    path: /data/app/~~akXnKSJ9l9Z-a5MPy9B96g==/com.vphonegaga.titan-Kvn3N9CYD4S1zkZKRsMr5w==/base.apk
+      arm64: [status=verify] [reason=install] [primary-abi]
+        [location is /data/app/~~akXnKSJ9l9Z-a5MPy9B96g==/com.vphonegaga.titan-Kvn3N9CYD4S1zkZKRsMr5w==/oat/arm64/base.odex]
+
+Compiler stats:
+  [com.vphonegaga.titan]
+     base.apk - 2887
